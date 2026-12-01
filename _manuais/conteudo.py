@@ -219,4 +219,77 @@ PLATAFORMAS = [
             ]),
         ],
     },
+    {
+        "id": "PrazosAgendas", "pasta": "PrazosAgendas", "arquivo": "LAWgico_PrazosAgendas_Manual",
+        "nome": "Controle de Prazos", "destaque": "e Agendas",
+        "url": "https://peixotoecury.github.io/dashboard-juridico/",
+        "sub": "Prazos, agendas e audiências do contencioso trabalhista, lidos do LM e atualizados ao longo do dia, com o painel de cada pessoa e a visão da coordenação.",
+        "secoes": [
+            ("Para que serve", "Uma só tela para saber o que vence, de quem é e o que já foi feito.", [
+                ("p", "O Controle de Prazos e Agendas reúne todos os prazos, agendas e audiências ativos do Trabalhista. Cada pessoa vê o "
+                      "que é dela no Meu Painel, e a coordenação acompanha a equipe inteira, cobra os fatais e confere o que foi baixado."),
+                ("lista", ["O que vence hoje e amanhã, por pessoa e por grupo",
+                           "O que ficou vencido e precisa de justificativa",
+                           "O que foi baixado no dia e as decisões novas que chegaram",
+                           "As audiências da pauta, com quem faz e quem prepara"]),
+            ]),
+            ("Como acessar", "Login com o seu usuário do e-mail e a senha passada pela Controladoria.", [
+                ("passos", [("Abra o endereço", "peixotoecury.github.io/dashboard-juridico, no computador ou no celular."),
+                            ("Digite o seu login", "É a parte do seu e-mail antes do @ (por exemplo, nome.sobrenome)."),
+                            ("Digite a senha", "A senha inicial é passada pela Controladoria. Troque no primeiro acesso.")]),
+                ("card", "amber", "Quem vê o quê", "Advogados, assistentes e estagiários entram direto no Meu Painel, só com os próprios itens. "
+                                                   "Coordenação e Controladoria têm acesso às demais abas."),
+                ("card", "cyan", "Sigla", "Cada pessoa é ligada aos prazos pela sigla de 3 letras do LM. Se um item seu não aparecer, confira no LM se a tarefa está na sua sigla."),
+            ]),
+            ("Como ler o status", "Contagem em dias úteis a partir de hoje.", [
+                ("tabela", ["Status", "Quando aparece"], [
+                    ["Vencido", "Prazo de dois ou mais dias úteis atrás que continua aberto no LM"],
+                    ["Fatal", "Último dia útil passado: precisa ser cumprido ou justificado hoje"],
+                    ["D-1", "Vence hoje"],
+                    ["D-2", "Vence no próximo dia útil"],
+                    ["Futuro", "Mais à frente"]]),
+                ("card", "cyan", "De onde vêm os dados", "Prazos, agendas e agenda da equipe saem direto do LM e se atualizam sozinhos ao longo do dia. "
+                                                         "As audiências vêm da Pauta de Audiências da Controladoria."),
+            ]),
+            ("Meu Painel", "Os seus prazos, agendas e audiências, com busca e exportação.", [
+                ("lista", ["Resumo com os totais por status e a distribuição dos seus itens",
+                           "Sub-abas Prazos, Agenda, Agenda Equipe e Audiências (audiências filtradas por quem fará)",
+                           "Busca por processo, cliente ou reclamante nas quatro tabelas ao mesmo tempo",
+                           "Exportar meus registros para Excel",
+                           "Incluir novo agendamento"]),
+                ("passos", [("Prazo Fatal sem cumprimento", "Registre a justificativa no próprio painel, antes do fim do dia."),
+                            ("Enviar justificativas dos fatais", "O botão monta o e-mail com as suas justificativas para a coordenação."),
+                            ("Aprovação", "A coordenação aprova as justificativas pelo botão Aprovar justificativas.")]),
+            ]),
+            ("Abas da coordenação", "Visão da equipe inteira, com filtro global por profissional, grupo e busca.", [
+                ("tabela", ["Aba", "O que mostra"], [
+                    ["Dashboard Executivo", "Visão geral de prazos, quadro de vencidos e de fatais, alertas por responsável e por grupo"],
+                    ["Prazos", "Todos os prazos com status, UF e busca, e exportação"],
+                    ["Vencidos", "Tudo que está vencido (prazos, agendas, agenda da equipe e audiências) numa lista só"],
+                    ["Agendas e Agenda Equipe", "Agendas por status, com filtro de ciências e exportação"],
+                    ["Audiências", "Pauta por tipo e por equipe, com as redesignadas e canceladas"],
+                    ["Baixados no Dia", "O que sumiu do LM de um dia para o outro, isto é, foi baixado; conferir no PJe o protocolo"],
+                    ["Controle de Decisões", "Sentenças, acórdãos, execuções e laudos detectados hoje, com o botão Alertas de Decisão"],
+                    ["Transferência de Pastas", "Pedido de troca de responsável de pasta, um por vez ou em lote por planilha, com aviso ao suporte do LM"],
+                    ["Divergências de Equipe", "Prazos e agendas com responsável ou cliente fora da divisão da equipe, para revisão"],
+                    ["Quadro Geral", "Resumo completo por status para conferência"],
+                    ["Exposição por Grupo", "Prazos fatais agrupados por grupo e profissional"],
+                    ["Gestão de Usuários", "Cadastro de quem acessa, com nível e equipe"]]),
+            ]),
+            ("Alertas e cobranças", "E-mails prontos para a coordenação cobrar o que vence.", [
+                ("lista", ["Alertas de Fatais e D-1 por responsável: um e-mail por pessoa, com cópia para a coordenação do grupo",
+                           "Alertas por grupo: um e-mail para a coordenação de cada grupo",
+                           "Vencidos entram nas cobranças junto com os fatais",
+                           "Alertas de Decisão: avisa a equipe das decisões novas detectadas no dia"]),
+                ("card", "amber", "E-mail grande", "Quando o texto passa do limite do Outlook, o sistema copia o conteúdo completo para a área de "
+                                                   "transferência e abre o e-mail resumido: é só colar no corpo."),
+            ]),
+            ("Dicas", "Boas práticas do dia a dia.", [
+                ("lista", ["Abra o Meu Painel no início do dia e de novo antes das 16h",
+                           "Fatal não cumprido sempre com justificativa, no mesmo dia",
+                           "Item que não é seu? Peça a transferência pela aba Transferência de Pastas ou à Controladoria",
+                           "Dúvidas, acessos e sugestões: fale com a Controladoria"]),
+            ]),
+        ],
+    },
 ]

@@ -252,7 +252,11 @@ def apresentacao(P, saida):
 
 
 def main():
+    import sys
+    so = set(sys.argv[1:])  # opcional: gerar só os ids pedidos
     for P in PLATAFORMAS:
+        if so and P["id"] not in so:
+            continue
         pasta = REPO / P["pasta"]
         pasta.mkdir(exist_ok=True)
         h = manual_html(P)
